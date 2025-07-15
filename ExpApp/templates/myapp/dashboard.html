@@ -1,0 +1,56 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Dashboard | Expense Tracker{% endblock %}
+{% block dashboard %}
+<style>
+  .dashboard-section {
+    padding: 60px 20px;
+    min-height: 100vh;
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dashboard-cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
+    margin-top: 20px;
+  }
+
+  .dashboard-card {
+    background: #fff;
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 250px;
+  }
+
+  .dashboard-card h3 {
+    color: cadetblue;
+    margin-bottom: 10px;
+  }
+</style>
+<div class="dashboard-section" data-aos="fade-down">
+  <h2>Welcome, {{ user.username }}!</h2>
+  <div class="dashboard-cards">
+    <div class="dashboard-card">
+      <h3>Total Expenses</h3>
+      <p>Rs. {{ total_expenses }}</p>
+    </div>
+    <div class="dashboard-card">
+      <h3>Monthly Budget</h3>
+      <p>Rs. {{ user_budget }}</p>
+    </div>
+    <div class="dashboard-card">
+      <h3>Remaining</h3>
+      <p>Rs. {{ budget_remaining }}</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

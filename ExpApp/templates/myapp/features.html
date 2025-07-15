@@ -1,0 +1,144 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Features | Expense Tracker{% endblock %}
+
+{% block features %}
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    margin: 0;
+    color: #fff;
+  }
+
+  .section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .section h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    width: 100%;
+  }
+
+  .feature-box {
+    background-color: #ffffff;
+    color: #333;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
+
+  .feature-box i {
+    font-size: 36px;
+    color: cadetblue;
+    margin-bottom: 15px;
+  }
+
+  .timeline {
+    max-width: 900px;
+    color: #fff;
+    text-align: left;
+  }
+
+  .timeline-step {
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #fff;
+    padding: 15px 25px;
+    margin: 15px 0;
+    border-radius: 6px;
+  }
+
+  .cta {
+    background-color: #ffffff;
+    color: #333;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .cta a {
+    display: inline-block;
+    background-color: cadetblue;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+
+  .cta a:hover {
+    background-color: #004f4f;
+  }
+</style>
+
+<div class="section" data-aos="fade-down">
+  <h2>Why Choose Expense Tracker?</h2>
+  <div class="features-grid">
+    <div class="feature-box">
+      <i class="fas fa-lock"></i>
+      <h4>Secure Login</h4>
+      <p>Your data is protected with modern authentication practices.</p>
+    </div>
+    <div class="feature-box">
+      <i class="fas fa-edit"></i>
+      <h4>Expense Management</h4>
+      <p>Easily add, edit, and categorize your expenses.</p>
+    </div>
+    <div class="feature-box">
+      <i class="fas fa-chart-pie"></i>
+      <h4>Visual Analytics</h4>
+      <p>Pie and bar charts help you visualize your spending.</p>
+    </div>
+    <div class="feature-box">
+      <i class="fas fa-bell"></i>
+      <h4>Budget Alerts</h4>
+      <p>Stay within your limits with monthly budget warnings.</p>
+    </div>
+    <div class="feature-box">
+      <i class="fas fa-mobile-alt"></i>
+      <h4>Responsive Design</h4>
+      <p>Works smoothly on desktop and mobile devices.</p>
+    </div>
+    <div class="feature-box">
+      <i class="fas fa-download"></i>
+      <h4>Data Export</h4>
+      <p>Download your financial data as CSV for backup or analysis.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" data-aos="fade-up">
+  <h2>How It Works</h2>
+  <div class="timeline">
+    <div class="timeline-step"><strong>1. Sign Up:</strong> Create your free account securely.</div>
+    <div class="timeline-step"><strong>2. Add Expenses:</strong> Log your spending daily or weekly.</div>
+    <div class="timeline-step"><strong>3. Set a Budget:</strong> Define your monthly limit.</div>
+    <div class="timeline-step"><strong>4. Visualize:</strong> Check pie charts and summaries.</div>
+    <div class="timeline-step"><strong>5. Export:</strong> Download your data anytime in CSV format.</div>
+  </div>
+</div>
+
+<div class="section" data-aos="zoom-in">
+  <div class="cta">
+    <h2>Start Managing Your Money Smarter</h2>
+    <p>Track, save, and plan your finances with ease and confidence.</p>
+    <a href="{% url 'signup' %}">Create an Account</a>
+  </div>
+</div>
+
+{% endblock %}

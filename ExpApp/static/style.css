@@ -1,0 +1,490 @@
+.bodi {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, cadetblue, #004f4f);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #fff;
+}
+.nav-manual {
+  position: absolute;
+  width: 100%;
+  bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.manual-btn {
+  border: 2px solid white;
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.manual-btn:hover {
+  background: white;
+}
+
+header {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #003b3b;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.container {
+  margin-top: 100px;
+}
+.logo a{
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  padding: 8px 16px;
+  text-decoration: none;
+  color: white;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: white;
+  color: black;
+}
+.login-signup-btn {
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 15px;
+  border: 1px solid cadetblue;
+  background-color: white;
+  color: cadetblue;
+  transition: transform 0.2s;
+}
+.login-signup-btn:hover {
+  transform: scale(1.1);
+  background-color: cadetblue;
+  color: white;
+}
+.btn-primary {
+  padding: 8px 16px;
+  background-color: cadetblue;
+  color: white;
+  border-radius: 5px;
+  transition: transform 0.2s;
+}
+.btn-primary:hover {
+  transform: scale(1.1);
+  background-color: white;
+  border: 1px solid cadetblue;
+  color: cadetblue;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+.toggle-btn:hover {
+  color: #ccc;
+}
+.toggle-btn:focus {
+  outline: 2px solid #0d6efd; /* new focus style */
+}
+.toggle-btn:active {
+  transform: scale(0.95);
+}
+.carousel-image {
+  height: 700px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 0 20px grey;
+}
+/* NEW TOP HERO CARD */
+
+.hero-section {
+  margin:30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, #e0f7f7 50%, rgba(0, 128, 128, 0.1));
+  border-radius:15px;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-content h1 {
+  font-size: 36px;
+  color: #1f1f1f;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+  color: teal;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn-pri {
+  padding: 12px 24px;
+  background-color: teal;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.btn-pri:hover {
+  background-color: #006666;
+}
+
+.store-badges {
+  display: flex;
+  gap: 15px;
+}
+
+.store-badges img {
+  width: 140px;
+  height: auto;
+}
+
+.hero-image img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* TOP HERO CARD OLD */
+.hero {
+  margin-top:100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+  box-shadow: 0 5px 100px rgba(0, 0, 0, 0.1);
+  border: 1px solid transparent;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+/* Sidebar styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  
+  /* Expanded width */
+  width: 240px !important;
+  background: #002f2f;
+  color: white;
+  height: 100vh;
+  transition: width 0.3s ease;
+  padding-top: 70px;
+}
+
+.sidebar.collapsed {
+  width: 80px !important;
+}
+
+.sidebar-toggle {
+  cursor: pointer;
+  font-size: 20px;
+  padding: 20px;
+} 
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.sidebar-menu li {
+  
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  transition: background 0.3s;
+}
+
+.sidebar-menu li:hover {
+  background: white;
+  color: black;
+  cursor: pointer;
+}
+
+.sidebar-menu .icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.sidebar.collapsed .label {
+  display: none;
+}
+
+
+
+/* FEature cards */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 60px 20px;
+}
+
+.feature-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  text-align: center;
+  transition: transform 0.3s, border 0.2s;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+  background-color: white;
+  color:black;
+  cursor:pointer
+}
+
+/* Footer */
+.site-footer {
+  background-color: #f0f0f0;
+  color: #222;
+  padding: 40px 20px 20px 20px;
+  font-size: 15px;
+  margin-top: 40px;
+  border-top: 1px solid #ccc;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.site-footer {
+  background-color: #003b3b; /* Darker teal to contrast body */
+  color: #e0f7f7; /* Light text for readability */
+  padding: 50px 30px 20px;
+  font-size: 15px;
+  margin-top: 60px;
+  border-top: 2px solid #007a7a;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #00c2c2; /* Brighter accent teal */
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #e0f7f7;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #00c2c2;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #007a7a;
+  font-size: 14px;
+  color: #b0dcdc;
+}
+
+
+
+
+
+
+
+/* About Page  */
+.about-section {
+  background-color: #e0f7f7;
+  /* light cadetblue tone */
+  padding: 60px 20px;
+  color: #004d4d;
+  font-family: 'Segoe UI', sans-serif;
+  border-radius: 12px;
+}
+
+.about-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: cadetblue;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.about-features {
+  margin-top: 20px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.about-features li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  background: #d2f0f0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #003333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+  min-width: 300px;
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+/* My profile page */
+.profile-container {
+  background-color: #ffffff;
+  color: #333;
+  padding: 40px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  margin:20px auto;
+
+}
+
+.profile-container h2 {
+  color: cadetblue;
+  margin-bottom: 20px;
+}
+
+.profile-item {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.btn-profile {
+  background-color: cadetblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-profile:hover {
+  background-color: #004f4f;
+}

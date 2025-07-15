@@ -1,0 +1,89 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Add Expense{% endblock %}
+
+{% block add_expenses %}
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    margin: 0;
+    color: #fff;
+  }
+
+  .add-expense-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    padding: 20px;
+  }
+
+  .expense-form-container {
+    background-color: #ffffff;
+    color: #333;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+
+  .expense-form-container h2 {
+    color: cadetblue;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .expense-form-container input,
+  .expense-form-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+
+  .btn-expense {
+    width: 100%;
+    padding: 12px;
+    background-color: cadetblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+  }
+
+  .btn-expense:hover {
+    background-color: #004f4f;
+  }
+
+  .back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: cadetblue;
+    text-decoration: none;
+  }
+
+  .back-link:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<div class="add-expense-wrapper" data-aos="fade-up">
+  <div class="expense-form-container">
+    <h2>Add Expense</h2>
+    <form method="POST">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="btn-expense">Add Expense</button>
+    </form>
+    <a href="{% url 'expense_list' %}" class="back-link">← Back to Expense List</a>
+  </div>
+</div>
+{% endblock %}

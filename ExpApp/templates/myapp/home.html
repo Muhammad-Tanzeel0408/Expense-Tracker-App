@@ -1,0 +1,62 @@
+{% extends 'myapp/base.html' %}
+{% load static %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+
+<section class="hero" data-aos="fade-down">
+  <div class="hero-text">
+    <h1 data-aos="fade-right">Track Your Expenses Effortlessly</h1>
+    <p data-aos="fade-right" data-aos-delay="100">
+      Manage your budget, monitor your spending, and reach your financial goals with ease.
+    </p>
+    <a class="btn-primary" style="text-decoration: none;" href="{% url 'expense_list' %}">Get Started</a>
+      {% comment %} <button class="login-signup-btn">View Demo</button> {% endcomment %}
+    
+  </div>
+</section>
+
+
+<!-- ===== Features Section ===== -->
+<section class="features" data-aos="fade-up">
+    <div class="feature-card">
+        <img src="{% static 'images/budget-insight.png' %}" alt="Budget Insights" style="width: 64px;height: 64px;object-fit: contain;margin-bottom: 16px;display: block;margin-left: auto;margin-right: auto;" class="feature-icon">
+        <h3>Budget Insights</h3>
+        <p>Get detailed breakdowns of your monthly expenses and income.</p>
+    </div>
+    <div class="feature-card">
+        <img src="{% static 'images/visual-charts.png' %}" alt="Visual Charts" style="width: 64px;height: 64px;object-fit: contain;margin-bottom: 16px;display: block;margin-left: auto;margin-right: auto;" class="feature-icon">
+        <h3>Visual Charts</h3>
+        <p>Analyze your spending patterns with interactive graphs.</p>
+    </div>
+    <div class="feature-card">
+        <img src="{% static 'images/reminders.png' %}" alt="Alerts & Reminders" style="width: 64px;height: 64px;object-fit: contain;margin-bottom: 16px;display: block;margin-left: auto;margin-right: auto;" class="feature-icon">
+        <h3>Alerts & Reminders</h3>
+        <p>Never miss a bill payment or go over budget again.</p>
+    </div>
+    <div class="feature-card">
+        <img src="{% static 'images/secure-data.png' %}" alt="Secure Data" style="width: 64px;height: 64px;object-fit: contain;margin-bottom: 16px;display: block;margin-left: auto;margin-right: auto;" class="feature-icon">
+        <h3>Secure Data</h3>
+        <p>All your financial data is encrypted and safe.</p>
+    </div>
+</section>
+
+
+{% comment %} Other section  {% endcomment %}
+<section class="hero-section" data-aos="fade-up">
+    <div class="hero-content">
+        <h1>Experience a fresh way to <span>manage money</span></h1>
+        <p>Reach your goals with personalized insights, custom budgets, spend tracking, and subscription monitoring—all
+            for free.</p>
+        {% if not request.user.is_authenticated %}
+            <div class="cta-buttons">
+                <a href="{% url 'signup' %}" class="btn-pri">Sign up now</a>
+            </div>
+        {% endif %}
+    </div>
+    <div class="hero-image">
+        <img src="{% static 'images/slider3.jpg' %}" alt="User on phone" />
+    </div>
+</section>
+{% endblock %}

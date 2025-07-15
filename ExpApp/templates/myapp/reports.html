@@ -1,0 +1,45 @@
+
+
+<!-- REPORTS PAGE -->
+{% extends 'myapp/base.html' %}
+{% block title %}Reports | Expense Tracker{% endblock %}
+{% block reports %}
+<style>
+  .reports-section {
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    padding: 60px 20px;
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chart-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    color: #333;
+    margin-bottom: 30px;
+  }
+</style>
+<div class="reports-section" data-aos="fade-up">
+  <h2>Spending Overview</h2>
+  <div class="chart-card">
+    <canvas id="categoryChart"></canvas>
+  </div>
+  <div class="chart-card">
+    <canvas id="monthlyChart"></canvas>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  const categoryData = {{ category_data|safe }};
+  const monthlyData = {{ monthly_data|safe }};
+  new Chart(document.getElementById('categoryChart'), categoryData);
+  new Chart(document.getElementById('monthlyChart'), monthlyData);
+</script>
+{% endblock %}

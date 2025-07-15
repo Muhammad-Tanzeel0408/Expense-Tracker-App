@@ -1,0 +1,15 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Delete Expense{% endblock %}
+{% block add_expenses %}
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 60vh;">
+  <div class="card p-4 text-center shadow-lg" style="max-width: 400px; border-radius: 12px;">
+    <h4 class="mb-3">Are you sure you want to delete:</h4>
+    <p><strong>{{ expense.title }}</strong><br>Amount: Rs. {{ expense.amount }}</p>
+    <form method="POST">
+      {% csrf_token %}
+      <button type="submit" class="btn btn-danger">Yes, Delete</button>
+      <a href="{% url 'expense_list' %}" class="btn btn-secondary ml-2">Cancel</a>
+    </form>
+  </div>
+</div>
+{% endblock %}

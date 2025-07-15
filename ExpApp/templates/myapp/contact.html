@@ -1,0 +1,57 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Contact Us | Expense Tracker{% endblock %}
+
+{% block contact %}
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    margin: 0;
+    color: #fff;
+  }
+
+  .contact-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px 40px;
+  }
+
+  .contact-card {
+    background-color: #ffffff;
+    color: #333;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .contact-card h2 {
+    text-align: center;
+    color: cadetblue;
+    margin-bottom: 25px;
+  }
+
+  .contact-card p {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .contact-card .highlight {
+    color: cadetblue;
+    font-weight: bold;
+  }
+</style>
+
+<div class="contact-container" data-aos="fade-up">
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+    <p>If you have any questions, suggestions, or issues using the Expense Tracker, feel free to reach out!</p>
+    <p>Email us at: <span class="highlight">support@expensetrack.com</span></p>
+    <p>Phone: <span class="highlight">+92-123-4567890</span></p>
+    <p>Address: <span class="highlight">FUUAST Campus, Islamabad, Pakistan</span></p>
+  </div>
+</div>
+{% endblock %}

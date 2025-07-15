@@ -1,0 +1,35 @@
+{% extends 'myapp/base.html' %}
+{% load static %}
+
+{%block title%}About Us{% endblock %}
+
+{% block contentAbout %}
+
+<section class="about-section" data-aos="fade-down">
+    <div class="container">
+      <div class="about-content">
+        <h2>About Us</h2>
+        <p>
+          Welcome to <strong>ExpenseTrack</strong>, your trusted partner in managing personal finances.
+          Our mission is to make tracking your expenses simple, visual, and stress-free.
+          Whether you're a student, a professional, or an entrepreneur—our tools empower you to make smarter financial decisions.
+        </p>
+        <p>
+          With intuitive dashboards, smart alerts, and robust privacy standards, ExpenseTrack ensures your
+          financial journey is efficient and secure.
+        </p>
+        <ul class="about-features">
+          <li>✅ Easy-to-use dashboards and spending insights</li>
+          <li>📱 Fully responsive and user-friendly experience</li>
+          <li>📊 Visual reports and budgeting tips tailored for you</li>
+        </ul>
+      </div>
+  
+      <div class="about-image">
+        <img src="{% static 'images/slider2.jpg' %}" alt="About Expense Tracker">
+      </div>
+    </div>
+  </section>
+  
+  
+{% endblock %}

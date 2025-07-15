@@ -1,0 +1,17 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Edit Expense{% endblock %}
+{% block add_expenses %}
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+  <div class="card p-4 shadow-lg" style="max-width: 500px; width: 100%; border-radius: 15px;">
+    <h3 class="text-center mb-4 text-cadetblue">Edit Expense</h3>
+    <form method="POST">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="btn btn-primary w-100 mt-3">Save Changes</button>
+    </form>
+    <div class="text-center mt-3">
+      <a href="{% url 'expense_list' %}" class="text-muted">← Back to Expense List</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

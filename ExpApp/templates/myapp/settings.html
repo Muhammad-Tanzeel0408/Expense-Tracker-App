@@ -1,0 +1,74 @@
+{% extends 'myapp/base.html' %}
+{% block title %}Settings | Expense Tracker{% endblock %}
+{% block settings %}
+<style>
+  .settings-section {
+    background: linear-gradient(to right, cadetblue, #004f4f);
+    padding: 60px 20px;
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+  }
+
+  .settings-card {
+    background: #fff;
+    color: #333;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .settings-card h2 {
+    color: cadetblue;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+
+  .settings-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+  }
+
+  .settings-form input[type="number"],
+  .settings-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 8px;
+  }
+
+  .settings-form button {
+    margin-top: 25px;
+    background: cadetblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .settings-form button:hover {
+    background-color: #004f4f;
+  }
+</style>
+<div class="settings-section" data-aos="fade-up">
+  <div class="settings-card">
+    <h2>Account Settings</h2>
+    <form method="POST" class="settings-form">
+      {% csrf_token %}
+      <label for="email">Email:</label>
+      <input type="email" name="email" value="{{ user.email }}" required />
+
+      <label for="budget">Monthly Budget:</label>
+      <input type="number" name="budget" value="{{ user.profile.budget }}" min="0" step="any" required />
+
+      <button type="submit">Update Settings</button>
+    </form>
+  </div>
+</div>
+{% endblock %}
