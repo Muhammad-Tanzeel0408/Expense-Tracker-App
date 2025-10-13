@@ -22,25 +22,25 @@
             {% include 'myapp/sidebar.html' %}
             <div>
                 <main class="container">
-                        {% if request.path == '/ExpApp/' %}
+                        {% if request.path == '/' %}
                           {% block content %}{% endblock %}
-                        {% elif request.path == '/ExpApp/about/' %}
+                        {% elif request.path == '/about/' %}
                           {% block contentAbout %}{% endblock %}
-                        {% elif request.path == '/ExpApp/profile/' %}
+                        {% elif request.path == '/profile/' %}
                           {% block myprofile %}{% endblock %}
-                        {% elif request.path == '/ExpApp/features/' %}
+                        {% elif request.path == '/features/' %}
                           {% block features %}{% endblock %}
-                        {% elif request.path == '/ExpApp/contact/' %}
+                        {% elif request.path == '/contact/' %}
                           {% block contact %}{% endblock %}
-                        {% elif request.path == '/ExpApp/dashboard/' %}
+                        {% elif request.path == '/dashboard/' %}
                           {% block dashboard %}{% endblock %}
-                        {% elif request.path == '/ExpApp/reports/' %}
+                        {% elif request.path == '/reports/' %}
                           {% block reports %}{% endblock %}
-                        {% elif request.path == '/ExpApp/settings/' %}
+                        {% elif request.path == '/settings/' %}
                           {% block settings %}{% endblock %}
-                        {% elif request.path == '/ExpApp/expenses/' %}
+                        {% elif request.path == '/expenses/' %}
                           {% block expenses %}{% endblock %}
-                        {% elif request.path == '/ExpApp/expenses/add/' %}
+                        {% elif request.path == '/expenses/add/' %}
                           {% block add_expenses %}{% endblock %}
                         {% endif %}
                 </main>
